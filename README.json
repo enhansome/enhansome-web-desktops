@@ -61,7 +61,7 @@
             "open_issues": 187,
             "owner": "captbaritone",
             "repo": "webamp",
-            "stars": 11376,
+            "stars": 11375,
             "topics": [
               "html5",
               "javascript",
@@ -137,7 +137,7 @@
             "open_issues": 61,
             "owner": "1j01",
             "repo": "98",
-            "stars": 1443,
+            "stars": 1442,
             "topics": [
               "classic",
               "desktop",
@@ -494,7 +494,7 @@
             "open_issues": 0,
             "owner": "DustinBrett",
             "repo": "daedalOS",
-            "stars": 13118,
+            "stars": 13121,
             "topics": [
               "desktop-environment",
               "javascript",
@@ -604,7 +604,7 @@
             "open_issues": 0,
             "owner": "vivek9patel",
             "repo": "vivek9patel.github.io",
-            "stars": 4324,
+            "stars": 4327,
             "topics": [
               "nextjs",
               "personal-portfolio",
@@ -720,7 +720,7 @@
             "open_issues": 9,
             "owner": "Renovamen",
             "repo": "playground-macos",
-            "stars": 3504,
+            "stars": 3503,
             "topics": [
               "portfolio",
               "react",
@@ -748,7 +748,7 @@
             "open_issues": 47,
             "owner": "PuruVJ",
             "repo": "macos-web",
-            "stars": 2687,
+            "stars": 2688,
             "topics": [
               "macos",
               "svelte"
@@ -823,7 +823,7 @@
             "open_issues": 1,
             "owner": "heathervv",
             "repo": "portfolio-chatbot",
-            "stars": 24,
+            "stars": 25,
             "topics": [
               "chatbot",
               "javascript",
@@ -931,7 +931,7 @@
             "open_issues": 15,
             "owner": "blueedgetechno",
             "repo": "win11React",
-            "stars": 9654,
+            "stars": 9655,
             "topics": [
               "css",
               "hacktoberfest",
@@ -1134,7 +1134,7 @@
             "id": 304706014,
             "language": "TypeScript",
             "license": "Unlicense",
-            "last_commit": "2026-11-28T20:16:01Z",
+            "last_commit": "2026-12-02T06:40:33Z",
             "open_issues": 4,
             "owner": "robbiebyrd",
             "repo": "classicy",
@@ -1435,7 +1435,7 @@
             "open_issues": 17,
             "owner": "henryjeff",
             "repo": "portfolio-website",
-            "stars": 2605,
+            "stars": 2607,
             "topics": [
               "portfolio"
             ]
@@ -1483,7 +1483,7 @@
             "open_issues": 17,
             "owner": "prettydiff",
             "repo": "share-file-systems",
-            "stars": 146,
+            "stars": 147,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:57.630Z"
@@ -1830,7 +1830,7 @@
             "id": 666135770,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:42:56Z",
+            "last_commit": "2026-12-01T13:47:17Z",
             "open_issues": 6,
             "owner": "prozilla-os",
             "repo": "ProzillaOS",
@@ -2340,7 +2340,7 @@
             "open_issues": 0,
             "owner": "runnova",
             "repo": "NovaOS",
-            "stars": 55,
+            "stars": 57,
             "topics": [
               "browser-os",
               "client-side",
@@ -2369,10 +2369,10 @@
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-10T05:21:52Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "MercuryWorkshop",
             "repo": "anuraOS",
-            "stars": 540,
+            "stars": 542,
             "topics": [
               "linux",
               "v86",
@@ -2797,7 +2797,7 @@
             "id": 688036314,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T15:24:21Z",
+            "last_commit": "2026-12-02T02:05:01Z",
             "open_issues": 1,
             "owner": "zerosoul",
             "repo": "ohminesweeper.online",
@@ -2877,7 +2877,7 @@
             "id": 257383760,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T04:09:03Z",
+            "last_commit": "2026-12-02T06:48:33Z",
             "open_issues": 16,
             "owner": "ThornWalli",
             "repo": "web-workbench",
@@ -2956,7 +2956,7 @@
             "id": 968108008,
             "language": "Svelte",
             "license": "MIT",
-            "last_commit": "2026-11-14T08:50:47Z",
+            "last_commit": "2026-12-01T23:30:27Z",
             "open_issues": 1,
             "owner": "khui0",
             "repo": "kennyhui-desktop",
@@ -3329,7 +3329,7 @@
             "id": 838188931,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-01T03:23:06Z",
+            "last_commit": "2026-12-02T09:49:14Z",
             "open_issues": 0,
             "owner": "Codfisher",
             "repo": "cod-aquarium",
@@ -3592,7 +3592,7 @@
             "open_issues": 12,
             "owner": "lqs",
             "repo": "retrotick",
-            "stars": 312,
+            "stars": 313,
             "topics": [
               "emulator",
               "win16",
@@ -3884,7 +3884,7 @@
             "id": 1127621701,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-30T17:37:49Z",
+            "last_commit": "2026-12-01T09:38:18Z",
             "open_issues": 0,
             "owner": "zixing8284",
             "repo": "murasaki",
@@ -3982,7 +3982,7 @@
             "open_issues": 4,
             "owner": "Reeyuki",
             "repo": "YukiOS",
-            "stars": 87,
+            "stars": 89,
             "topics": [
               "browser-os",
               "client-only",
@@ -4288,7 +4288,7 @@
             "open_issues": 0,
             "owner": "surfine",
             "repo": "AI-System-6",
-            "stars": 9,
+            "stars": 10,
             "topics": [
               "ai",
               "browser-os",
@@ -4503,7 +4503,7 @@
             "open_issues": 0,
             "owner": "PhreshOS",
             "repo": "system",
-            "stars": 322,
+            "stars": 323,
             "topics": [
               "desktop-environment",
               "phreshos",
@@ -4519,7 +4519,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:38:55.733Z",
+    "last_updated": "2026-12-02T12:24:42.099Z",
     "original_repository_info": {
       "archived": false,
       "description": "Websites, web apps, portfolios that look like desktop operating systems",
@@ -4531,7 +4531,7 @@
       "open_issues": 0,
       "owner": "syxanash",
       "repo": "awesome-web-desktops",
-      "stars": 2165,
+      "stars": 2166,
       "topics": [
         "awesome",
         "awesome-list",
